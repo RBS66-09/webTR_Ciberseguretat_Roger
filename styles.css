@@ -99,6 +99,18 @@ img {
   margin: 1rem 0;
 }
 
+.video-box {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.video-box video {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
 .resultats {
   display: flex;
   flex-wrap: wrap;
