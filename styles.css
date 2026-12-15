@@ -100,12 +100,12 @@ img {
 }
 
 .video-box {
-  max-width: 500px;
+  max-width: 200px;
   margin: 0 auto;
 }
 
 .video-box video {
-  width: 100%;
+  width: 50%;
   height: auto;
   display: block;
   border-radius: 8px;
