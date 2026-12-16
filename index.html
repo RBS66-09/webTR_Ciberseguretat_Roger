@@ -29,7 +29,7 @@
     <section id="inici" class="panell actiu">
       <h2>Benvingut/da</h2>
       <p><b><i>WEB EN FASE DE DESENVOLUPAMENT</i></b></p>
-      <p>Sóc en Roger, estudiant de 2n de batxillerat. Aquí trobaràs un resum de la part pràctica del meu treball de recerca.</p>
+      <p>Soc en Roger, estudiant de 2n de batxillerat. Aquí trobaràs un resum de la part pràctica del meu treball de recerca.</p>
       <p>La motivació darrere d'aquest treball és el meu interès pel món de la programació i la ciberseguretat, concretament el <b><i>"pentesting".</i></b></p>
       <br>
       <p>La part pràctica d'aquest treball està dividida en diferents auditories.</p>
@@ -42,8 +42,8 @@
       <br>
       <p>Una vegada començat el treball, vaig fer una extensa recerca sobre diferents vulnerabilitats i <b><i>malwares</i></b> per a analitzar en el meu propi equip d'una forma controlada.</p>
       <p>En realitzar les proves en els meus dispositius personals, la meva màxima prioritat era conèixer l'abast de les eines utilitzades, ja que no podia posar en perill el meu ordinador personal.</p>
-      <p>Vaig fer probes amb <i><b>apk</b></i>'s malicioses, les quals permetien un cert control sobre el dispositiu infectat arribant a geolocalitzar-lo entre altres coses. També vaig fer probes amb <i><b>pdf</b></i>'s maliciosos els quals aprofitaven una vulnerabilitat d'una versió antiga d'adobe acrobat reader, però la versió que tenia al meu equip personal era massa nova i em va servir per comprovar que la vulnerabilitat havia estat arreglada fa temps. Ambdues probes les vaig realitzar amb una eina anomenada <i><b>metasploit</b></i>, que serveix per generar i executar <i><b>exploits</b></i>.</p>
-      <p>Posteriorment vaig fer probes amb l'eina de phishing i els scripts que vaig programar en <i><b>python</b></i> per a les diferents auditories.</p>
+      <p>Vaig fer proves amb <i><b>apk</b></i> malicioses, les quals permetien un cert control sobre el dispositiu infectat arribant a geolocalitzar-lo entre altres coses. També vaig fer proves amb <i><b>pdf</b></i> maliciosos els quals aprofitaven una vulnerabilitat d'una versió antiga d'Adobe Acrobat Reader, però la versió que tenia al meu equip personal era massa nova i em va servir per comprovar que la vulnerabilitat havia estat arreglada fa temps. Ambdues proves les vaig realitzar amb una eina anomenada <i><b>Metasploit</b></i>, que serveix per generar i executar <i><b>exploits</b></i>.</p>
+      <p>Posteriorment vaig fer proves amb l'eina de phishing i els scripts que vaig programar en <i><b>Python</b></i> per a les diferents auditories.</p>
     </section>
 
     <section id="phishing" class="panell">
@@ -60,7 +60,7 @@
 
     <section id="rev" class="panell">
       <h2>Reverse shell</h2>
-      <p>Per a aquesta auditoria vaig infectar el meu equip personal amb una <b><i>reverse shell</i></b>. Aquesta va estar programada exclusivament en Python i per a programar-la em vaig basar en un vídeo d'"<b><i>S4vitar</i></b>", però una vegada acabada vaig pensar en possibles modificacions pel programa. En aquell moment se'm va ocórrer la idea de fer que, a part d'enviar una connexió a la màquina atacant, el programa recavés informació de l'equip infectat com ara el <b><i>SO</i></b>, la versió d'aquest, l'arquitectura del processador...</p>
+      <p>Per a aquesta auditoria vaig infectar el meu equip personal amb una <b><i>reverse shell</i></b>. Aquesta va estar programada exclusivament en Python i per a programar-la em vaig basar en un vídeo d'"<b><i>S4vitar</i></b>", però una vegada acabada vaig pensar en possibles modificacions pel programa. En aquell moment se'm va ocórrer la idea de fer que, a part d'enviar una connexió a la màquina atacant, el programa recaptés informació de l'equip infectat com ara el <b><i>SO</i></b>, la versió d'aquest, l'arquitectura del processador...</p>
       <p>Durant l'auditoria em vaig trobar amb diversos problemes, entre els quals hi havia l'antivirus de Windows i la limitació que pateix i patia el programa per a operar fora de xarxes locals.</p>
       <br>
       <p>La infecció era bastant senzilla: una vegada l'usuari obria el programari maliciós, l'arxiu enviava una connexió cap a la màquina atacant, l'adreça <b><i>IP</i></b> de la qual estava <b><i>hardcoded</i></b>. Una vegada establerta la connexió, l'equip enviava a la màquina atacant la informació esmentada al paràgraf anterior i obria una consola <b><i>cmd</i></b> en segon pla la qual podia ser controlada amb màxims privilegis per la màquina atacant.</p>
@@ -83,13 +83,13 @@
       <img src="imgRansom2.png" alt="foto-ransom-2" class="foto-prova">
       <p>Abans de realitzar l'auditoria vaig preparar l'entorn amb la carpeta objectiu i diversos arxius amb extensió "<b><i>.txt</i></b>" en els quals hi havia contrasenyes (falses) i altres continguts suposadament privats.</p>
       <img src="imgRansom3.png" alt="foto-ransom-3" class="foto-prova">
-      <p>Finalment, en acabar tot el procés, quedava l'arxiu "<b><i>.txt.locked</i></b>", el qual contenia una cadena de caràcters il·legible degut al xifrat simètric "<b><i>fernet</i></b>".</p>
+      <p>Finalment, en acabar tot el procés, quedava l'arxiu "<b><i>.txt.locked</i></b>", el qual contenia una cadena de caràcters il·legible a causa del xifratge simètric "<b><i>Fernet</i></b>".</p>
       <img src="imgRansom4.png" alt="foto-ransom-4" class="foto-prova">
     </section>
 
     <section id="osint" class="panell">
       <h2>OSINT</h2>
-      <p>Per a la part d'<i><b>OSINT</b></i> la tècnica que més vaig utilitzar va ser "<i><b>google dorks</b></i>". Aquesta tècnica consisteix en fer cerques de la manera que es mostra a continuació per a acotar els resultats al que es vol trobar. Mitjançant aquesta tècnica vaig aconseguir trobar dades del meu germà, ja que buscant el meu nom complet, els 2 cognoms coincideixen amb els seus. Com que no vaig tenir gaire èxit amb la cerca, vaig provar amb perfils públics i amics. En la cerca d'informació sobre perfils públics, vaig escollir a Lamine Yamal i, després d'un procés de prova i error, vaig aconseguir trobar un "<i><b>dork</b></i>" el qual em va permetre veure informació sensible antiga del jugador del Barcelona i de rebot, també vaig trobar informació sobre Nico Williams. Pel que fa la cerca d'informació sobre amics meus, aquesta  es va centrar més en les xarxes socials. Aqui vaig poder rastrejar des de l'activitat d'un compte mitjançant "<i><b>google dorks</b></i>" fins a múltiples comptes d'un usuari a diferents xarxes socials amb <i><b>what's my name</b></i>".</p>
+      <p>Per a la part d'<i><b>OSINT</b></i> la tècnica que més vaig utilitzar va ser "<i><b>Google dorks</b></i>". Aquesta tècnica consisteix en fer cerques de la manera que es mostra a continuació per a acotar els resultats al que es vol trobar. Mitjançant aquesta tècnica vaig aconseguir trobar dades del meu germà, ja que buscant el meu nom complet, els 2 cognoms coincideixen amb els seus. Com que no vaig tenir gaire èxit amb la cerca, vaig provar amb perfils públics i amics. En la cerca d'informació sobre perfils públics, vaig escollir Lamine Yamal i, després d'un procés de prova i error, vaig aconseguir trobar un "<i><b>dork</b></i>" el qual em va permetre veure informació sensible antiga del jugador del Barcelona i, de rebot, també vaig trobar informació sobre Nico Williams. Pel que fa a la cerca d'informació sobre amics meus, aquesta es va centrar més en les xarxes socials. Aquí vaig poder rastrejar des de l'activitat d'un compte mitjançant "<i><b>Google dorks</b></i>" fins a múltiples comptes d'un usuari a diferents xarxes socials amb "<i><b>WhatsMyName</b></i>".</p>
       <section class="video-box">
         <video controls preload="metadata" playsinline>
           <source src="vidOSINT.mp4" type="video/mp4">
@@ -107,13 +107,13 @@
             <li>Utilitzar gestors de contrasenyes. (EL DE GOOGLE NO!)</li>
             <li>Activar el 2FA</li>
             <li>No utilitzar la mateixa contrasenya a més d'un compte</li>
-            <li>Revisar a webs com: <a href="https://haveibeenpwned.com/">https://haveibeenpwned.com/</a> si hi ha alguna filtració de dades que t'afecti, en cas d'haver-hi una, seria convenient aplicar les recomanacions anteriors
+            <li>Revisar a webs com: <a href="https://haveibeenpwned.com/">https://haveibeenpwned.com/</a> si hi ha alguna filtració de dades que t'afecti; en cas d'haver-n'hi una, seria convenient aplicar les recomanacions anteriors
           </ol>
         </li>
         <li>Mail i serveis de missatgeria
           <ol>
             <li>Desconfiar d'ofertes que semblin massa bones.</li>
-            <li>Desconfiar dels missatges amb un tó molt alarmant.</li>
+            <li>Desconfiar dels missatges amb un to molt alarmant.</li>
             <li>Verificar si l'adreça del correu electrònic o telèfon del remitent és l'oficial de l'empresa que diu ser.</li>
             <li>En cas d'entrar a un link, cal verificar que sigui oficial.</li>
           </ol>  
@@ -137,7 +137,7 @@
           <ol>
             <li><a href="https://github.com/RBS66-09/ReverseShell_RBS"><i>Reverse shell</i> emprada</a></li>
           </ol>
-        <li><i>Ransomware</i>
+        <li><i>Ransomware</i></li>
           <ol>
             <li><a href="https://github.com/RBS66-09/Ransomware-RBS">Ransomware emprat</a></li>
             <li><a href="https://github.com/RBS66-09/Ransomware-RBS">Desxifrador emprat</a></li>
